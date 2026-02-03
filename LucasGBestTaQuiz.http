@@ -1,0 +1,6 @@
+@LucasGBestTaQuiz_HostAddress = http://localhost:5018
+
+GET {{LucasGBestTaQuiz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
